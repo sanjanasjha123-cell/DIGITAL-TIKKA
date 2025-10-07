@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tikka - Social Media Brnding</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --dark-red: #7C0A02;
+            --white-cream: #F8F0E3;
+            --black: #121212;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            background-color: var(--white-cream);
+        }
+        .slide-container {
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            height: 100vh;
+        }
+        .slide {
+            scroll-snap-align: start;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .bg-gradient-brand {
+            background: linear-gradient(135deg, var(--dark-red), #4a0601);
+        }
+        .text-dark-red { color: var(--dark-red); }
+        .bg-dark-red { background-color: var(--dark-red); }
+        .border-dark-red { border-color: var(--dark-red); }
+        .hover\:bg-dark-red-dark:hover { background-color: #630802; }
+
+        .text-black { color: var(--black); }
+        .bg-black { background-color: var(--black); }
+        .border-black { border-color: var(--black); }
+        
+        .bg-white-cream { background-color: var(--white-cream); }
+        .text-white-cream { color: var(--white-cream); }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #f0f0f0;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+        }
+        .nav-dots {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 50;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .dot.active {
+            background: var(--dark-red);
+            transform: scale(1.2);
+            border-color: var(--white-cream);
+        }
+        .arrow-down {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); } 40% { transform: translateX(-50%) translateY(-20px); } 60% { transform: translateX(-50%) translateY(-10px); } }
+    </style>
+</head>
+<body class="bg-white-cream">
+
+    <div class="nav-dots">
+        <a href="#slide1" class="dot active"></a> <a href="#slide2" class="dot"></a> <a href="#slide3" class="dot"></a> <a href="#slide4" class="dot"></a> <a href="#slide5" class="dot"></a> <a href="#slide6" class="dot"></a> <a href="#slide7" class="dot"></a> <a href="#slide8" class="dot"></a> <a href="#slide9" class="dot"></a>
+    </div>
+
+    <div class="slide-container">  
+    <!-- Slide 1: Title -->  
+    <section id="slide1" class="slide bg-black text-white text-center">  
+        <div class="flex items-center gap-4 mb-4">  
+                         <h1 class="text-6xl md:text-8xl font-bold tracking-tight">Digital Tikka</h1>  
+        </div>  
+        <p class="text-2xl md:text-3xl mt-2 italic opacity-90">"Adding the masala to your media"</p>  
+        <p class="mt-8 max-w-2xl text-lg opacity-80">A proposal on how your businesses can increase visibility and achieve measurable growth by leveraging through social media marketing .</p>  
+         <div class="arrow-down text-white text-3xl">  
+            <i class="fas fa-chevron-down"></i>  
+        </div>  
+    </section> 
+
+        <!-- Slide 2: The Opportunity -->
+        <section id="slide2" class="slide bg-white-cream">
+            <div class="text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-dark-red mb-4">Your Customers Are Waiting Online</h2>
+                <p class="text-lg md:text-xl text-black max-w-3xl mx-auto">In today's digital-first India, an online presence isn't just an option—it's your biggest opportunity. We help you connect with your audience through content, creativity, and strategy, tailored just for you.</p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl">
+                <div class="p-6 text-center"><i class="fas fa-users text-5xl text-dark-red mb-4"></i><h3 class="text-2xl font-bold text-black">Reach New Customers</h3><p class="text-black mt-2">Connect with a wider audience beyond your physical location.</p></div>
+                <div class="p-6 text-center"><i class="fas fa-comments text-5xl text-dark-red mb-4"></i><h3 class="text-2xl font-bold text-black">Build Your Community</h3><p class="text-black mt-2">Create a loyal following that trusts and advocates for your brand.</p></div>
+                <div class="p-6 text-center"><i class="fas fa-chart-line text-5xl text-dark-red mb-4"></i><h3 class="text-2xl font-bold text-black">Drive Real Results</h3><p class="text-black mt-2">Turn online engagement into tangible business growth and sales.</p></div>
+            </div>
+            <div class="arrow-down text-black text-3xl"><i class="fas fa-chevron-down"></i></div>
+        </section>
+
+        <!-- Slide 3: Our Mission & Services -->
+        <section id="slide3" class="slide bg-white">
+             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center w-full max-w-6xl">
+                <div class="text-center lg:text-left"><h3 class="text-2xl font-semibold text-dark-red">Our Mission</h3><p class="text-4xl md:text-5xl font-bold text-black mt-2">"To make your brand stand out online with measurable results."</p></div>
+                 <div class="w-full">
+                     <h3 class="text-2xl font-semibold text-dark-red mb-4 text-center lg:text-left">Our Core Services</h3>
+                     <div class="space-y-6">
+                         <div class="card p-6 flex items-center gap-6"><i class="fas fa-pen-ruler text-4xl text-dark-red w-12 text-center"></i><div><h4 class="text-xl font-bold text-black">Content Creation</h4><p class="text-black">Engaging posts, dynamic reels, eye-catching graphics, and strategic event campaigns.</p></div></div>
+                         <div class="card p-6 flex items-center gap-6"><i class="fas fa-bullhorn text-4xl text-dark-red w-12 text-center"></i><div><h4 class="text-xl font-bold text-black">Social Media Management</h4><p class="text-black">Consistent posting, active engagement, and dedicated community building.</p></div></div>
+                     </div>
+                 </div>
+            </div>
+            <div class="arrow-down text-black text-3xl"><i class="fas fa-chevron-down"></i></div>
+        </section>
+
+        <!-- Slide 4: Social Media Packages -->
+        <section id="slide4" class="slide bg-white-cream">
+            <h2 class="text-4xl md:text-5xl font-bold text-black text-center mb-12">Social Media Packages</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-7xl">
+                <div class="card p-8 flex flex-col text-center border-t-8 border-gray-400 h-full"><h3 class="text-3xl font-bold text-black">Tikka Bite</h3><p class="text-lg text-gray-500 italic mt-1">Bite-sized content. Big-time impact.</p><p class="text-5xl font-bold text-dark-red my-6">₹5,000<span class="text-lg font-normal text-gray-500">/month</span></p><p class="text-black mb-6">For small businesses starting their online journey.</p><ul class="text-left space-y-3 text-black mb-8 flex-grow"><li class="flex items-start"><i class="fas fa-check-circle text-gray-500 mt-1 mr-3"></i> 10–12 posts/month</li><li class="flex items-start"><i class="fas fa-check-circle text-gray-500 mt-1 mr-3"></i> 3–4 stories per week</li><li class="flex items-start"><i class="fas fa-check-circle text-gray-500 mt-1 mr-3"></i> Basic community engagement</li><li class="flex items-start"><i class="fas fa-check-circle text-gray-500 mt-1 mr-3"></i> Monthly performance report</li></ul><button onclick="document.getElementById('slide8').scrollIntoView({behavior: 'smooth'});" class="mt-auto w-full bg-gray-700 text-white font-bold py-3 px-6 rounded-lg hover:bg-black transition-colors">Choose Plan</button></div>
+                <div class="card p-8 flex flex-col text-center border-t-8 border-dark-red transform lg:scale-105 h-full relative"><span class="absolute top-0 right-0 bg-dark-red text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-xl">POPULAR</span><h3 class="text-3xl font-bold text-black">Spice Mix</h3><p class="text-lg text-gray-500 italic mt-1">The secret spice behind your social.</p><p class="text-5xl font-bold text-dark-red my-6">₹10,000<span class="text-lg font-normal text-gray-500">/month</span></p><p class="text-black mb-6">For businesses aiming to build visibility & attract customers.</p><ul class="text-left space-y-3 text-black mb-8 flex-grow"><li class="flex items-start"><i class="fas fa-check-circle text-dark-red mt-1 mr-3"></i> 12 mixed-format posts/month</li><li class="flex items-start"><i class="fas fa-check-circle text-dark-red mt-1 mr-3"></i> 5 reels/month</li><li class="flex items-start"><i class="fas fa-check-circle text-dark-red mt-1 mr-3"></i> Interactive stories</li><li class="flex items-start"><i class="fas fa-check-circle text-dark-red mt-1 mr-3"></i> Full community management</li><li class="flex items-start"><i class="fas fa-check-circle text-dark-red mt-1 mr-3"></i> 3 extra festive posts</li><li class="flex items-start"><i class="fas fa-check-circle text-dark-red mt-1 mr-3"></i> Monthly report & strategy check-in</li></ul><button onclick="document.getElementById('slide8').scrollIntoView({behavior: 'smooth'});" class="mt-auto w-full bg-dark-red text-white font-bold py-3 px-6 rounded-lg hover:bg-dark-red-dark transition-colors">Choose Plan</button></div>
+                <div class="card p-8 flex flex-col text-center border-t-8 border-black h-full"><h3 class="text-3xl font-bold text-black">Masala Magic</h3><p class="text-lg text-gray-500 italic mt-1">Your brand, garnished with buzz.</p><p class="text-5xl font-bold text-dark-red my-6">₹15,000<span class="text-lg font-normal text-gray-500">/month</span></p><p class="text-black mb-6">For businesses seeking a high-impact social media presence.</p><ul class="text-left space-y-3 text-black mb-8 flex-grow"><li class="flex items-start"><i class="fas fa-check-circle text-black mt-1 mr-3"></i> 15 high-quality posts/month</li><li class="flex items-start"><i class="fas fa-check-circle text-black mt-1 mr-3"></i> 7 professionally edited reels</li><li class="flex items-start"><i class="fas fa-check-circle text-black mt-1 mr-3"></i> Engagement + promotional stories</li><li class="flex items-start"><i class="fas fa-check-circle text-black mt-1 mr-3"></i> 24/7 community management</li><li class="flex items-start"><i class="fas fa-check-circle text-black mt-1 mr-3"></i> In-depth monthly report</li></ul><button onclick="document.getElementById('slide8').scrollIntoView({behavior: 'smooth'});" class="mt-auto w-full bg-black text-white font-bold py-3 px-6 rounded-lg hover:bg-gray-800 transition-colors">Choose Plan</button></div>
+            </div>
+            <div class="arrow-down text-black text-3xl"><i class="fas fa-chevron-down"></i></div>
+        </section>
+
+        <!-- Slide 5: Our Process -->
+        <section id="slide5" class="slide bg-white">
+            <div class="text-center w-full max-w-6xl"><h2 class="text-4xl md:text-5xl font-bold text-black mb-12">Our Recipe for Success</h2>
+                <div class="relative">
+                    <div class="hidden md:block absolute top-12 left-0 w-full h-0.5 bg-transparent"><svg width="100%" height="2"><line x1="0" y1="1" x2="100%" y2="1" stroke="#7C0A02" stroke-width="4" stroke-dasharray="10 10"/></svg></div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                        <div class="flex flex-col items-center p-6"><div class="bg-gradient-brand text-white w-24 h-24 rounded-full flex items-center justify-center text-3xl font-bold mb-4 border-4 border-white shadow-md">1</div><h3 class="text-2xl font-bold text-dark-red">Create</h3><p class="text-black mt-2">Tailored content that resonates with your audience.</p></div>
+                        <div class="flex flex-col items-center p-6"><div class="bg-gradient-brand text-white w-24 h-24 rounded-full flex items-center justify-center text-3xl font-bold mb-4 border-4 border-white shadow-md">2</div><h3 class="text-2xl font-bold text-dark-red">Connect</h3><p class="text-black mt-2">Build meaningful engagement with your community.</p></div>
+                        <div class="flex flex-col items-center p-6"><div class="bg-gradient-brand text-white w-24 h-24 rounded-full flex items-center justify-center text-3xl font-bold mb-4 border-4 border-white shadow-md">3</div><h3 class="text-2xl font-bold text-dark-red">Celebrate</h3><p class="text-black mt-2">Highlight milestones, campaigns, and achievements.</p></div>
+                        <div class="flex flex-col items-center p-6"><div class="bg-gradient-brand text-white w-24 h-24 rounded-full flex items-center justify-center text-3xl font-bold mb-4 border-4 border-white shadow-md">4</div><h3 class="text-2xl font-bold text-dark-red">Collaborate</h3><p class="text-black mt-2">Optimize & scale using data-driven strategies.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="arrow-down text-black text-3xl"><i class="fas fa-chevron-down"></i></div>
+        </section>
+
+        <!-- Slide 6: Testimonials -->
+        <section id="slide6" class="slide bg-white-cream">
+            <div class="text-center w-full max-w-6xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-black mb-12">What Our Clients Say</h2>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="card p-8 text-left">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/60x60/7C0A02/FFFFFF?text=ANJALI" alt="ANJALI" class="rounded-full">
+                            <div class="ml-4"><h4 class="font-bold text-lg text-black">ANJALI</h4><p class="text-sm text-gray-500"></div>
+                        </div>
+                        <p class="text-black italic">"Digital Tikka transformed our online presence. Our engagement has doubled, and we have new customers walking in every day mentioning our Instagram page. They really get the local vibe!"</p>
+                    </div>
+                    <div class="card p-8 text-left">
+                        <div class="flex items-center mb-4">
+                            <img src="https://placehold.co/60x60/121212/FFFFFF?text=ROHIT" alt="ROHIT" class="rounded-full">
+                            <div class="ml-4"><h4 class="font-bold text-lg text-black">ROHIT</h4><p class="text-sm text-gray-500"></p></div>
+                        </div>
+                        <p class="text-black italic">"The Spice Mix package was perfect for us. The team is creative, professional, and the monthly reports make it easy to see the amazing results. Highly recommended for any small business."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="arrow-down text-black text-3xl"><i class="fas fa-chevron-down"></i></div>
+        </section>
+        
+        <!-- Slide 7: Why Choose Us -->
+        <section id="slide7" class="slide bg-white">
+             <div class="text-center w-full max-w-6xl">
+                <h2 class="text-4xl md:text-5xl font-bold text-black mb-12">Why Choose Digital Tikka?</h2>
+                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                    <div class="card p-8"><div class="flex items-center gap-4"><i class="fas fa-rupee-sign text-3xl text-dark-red"></i><h3 class="text-2xl font-bold text-black">Affordable & Tailored</h3></div><p class="text-black mt-2">Affordable plans tailored to your specific business needs and budget.</p></div>
+                    <div class="card p-8"><div class="flex items-center gap-4"><i class="fas fa-lightbulb text-3xl text-dark-red"></i><h3 class="text-2xl font-bold text-black">Customized Strategies</h3></div><p class="text-black mt-2">We create customized strategies, not one-size-fits-all cookie-cutter templates.</p></div>
+                    <div class="card p-8"><div class="flex items-center gap-4"><i class="fas fa-paint-brush text-3xl text-dark-red"></i><h3 class="text-2xl font-bold text-black">Creative & Trend-Focused</h3></div><p class="text-black mt-2">Our team stays ahead of the curve, bringing fresh and creative ideas to your brand.</p></div>
+                     <div class="card p-8"><div class="flex items-center gap-4"><i class="fas fa-file-alt text-3xl text-dark-red"></i><h3 class="text-2xl font-bold text-black">Transparent & Measurable</h3></div><p class="text-black mt-2">We provide transparent reporting that shows your measurable growth and ROI.</p></div>
+                 </div>
+            </div>
+            <div class="arrow-down text-black text-3xl"><i class="fas fa-chevron-down"></i></div>
+        </section>
+
+        <!-- Slide 8: Let's Connect -->
+        <section id="slide8" class="slide bg-gradient-brand text-white">
+            <div class="text-center">
+                <h2 class="text-5xl md:text-6xl font-bold">Let's Connect!</h2>
+                <p class="text-xl md:text-xl mt-4 opacity-90 max-w-2xl">Ready to add some masala to your media?</p>
+		<p class="text-xl md:text-xl mt-4 opacity-90 max-w-2xl">Let's talk about how we can help your business shine online.</p>
+                <div class="mt-12 space-y-6 text-lg">
+                    <div class="flex items-center justify-center gap-4"><i class="fas fa-phone"></i><a href="tel:7439584310" class="hover:underline">7439584310</a></div>
+                    <div class="flex items-center justify-center gap-4"><i class="fas fa-envelope"></i><a href="mailto:connect.digitaltikka@gmail.com" class="hover:underline">connect.digitaltikka@gmail.com</a></div>
+                    <div class="flex items-center justify-center gap-4"><i class="fab fa-instagram"></i><a href="https://www.instagram.com/digitaltikka.in/" target="_blank" class="hover:underline">@digitaltikka.in</a></div>
+                </div>
+            </div>
+        </section>
+        
+       
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- SCROLL NAVIGATION LOGIC ---
+            const sections = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            const observerOptions = { root: document.querySelector('.slide-container'), rootMargin: '0px', threshold: 0.6 };
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const slideIndex = Array.from(sections).indexOf(entry.target);
+                        dots.forEach(dot => dot.classList.remove('active'));
+                        if (dots[slideIndex]) dots[slideIndex].classList.add('active');
+                    }
+                });
+            }, observerOptions);
+            sections.forEach(section => observer.observe(section));
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    sections[index].scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
